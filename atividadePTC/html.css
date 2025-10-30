@@ -1,0 +1,93 @@
+html {
+    background-color:#DDD0C8;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+p {
+    color:#323232;
+    font-family: "Comic Neue";
+}
+
+h1 {
+    color:#323232;
+    font-family: "Comic Neue";
+}
+
+img {
+    width: 200px;
+    border-radius: 100px;
+    margin-top: 100px;
+}
+
+.Recomendações {
+    display: flex;
+    flex-direction: row;
+    gap: 160px;   
+}
+
+.botão {
+    text-decoration: none;
+    color: #323232;
+}
+
+.botão:hover{
+    background-color:#323232 ;
+    color: #DDD0C8 ; 
+}
+
+#SobreMim {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-family: "Comic Neue";
+    font-size: x-large;
+    color:#323232;
+    text-decoration: none;
+}
+
+#SobreMim:hover {
+    color: limegreen;
+}
+
+#imagens {
+    width: 300px;
+    border-radius: 0%;
+    margin-top: 0%;
+}
+
+.Informativos {
+    padding-left: 20px;
+}
+
+#logo-insta {
+    width: 15px;
+    border-radius: 0%;
+}
+
+.final-pag {
+    position: fixed;
+    bottom: 10px;
+    left: 868px;
+}
+
+footer a {
+    font-family: "Comic Neue";
+    text-decoration: none;
+    color: #323232
+}
+
+footer a:hover {
+    color: limegreen
+}
+
+#mensagem {
+    font-size: larger;
+    position: flex;
+    text-align: center;
+    padding-left: 15%;
+    padding-right: 15%;
+}
